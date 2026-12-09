@@ -14,17 +14,15 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-      - name: Check out repository
-        uses: actions/checkout@v4
-        with:
-          fetch-depth: 0
-
       - name: Create GitHub Release
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           TAG: ${{ github.ref_name }}
+          REPOSITORY: ${{ github.repository }}
         run: |
-          gh release create "$TAG" \
-            --verify-tag \
-            --generate-notes \
-            --title "$TAG"
+          gh api \
+            --method POST \
+            "/repos/$REPOSITORY/releases" \
+            -f "tag_name=$TAG" \
+            -f "name=$TAG" \
+            -F "generate_release_notes=true"
