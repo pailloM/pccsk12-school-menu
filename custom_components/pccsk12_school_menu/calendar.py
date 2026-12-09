@@ -124,6 +124,7 @@ def parse_week(
     payload: list,
     week_start: date,
     meal_time_id: int,
+    school: str,
 ) -> list[dict]:
     """Convert MenuLogic's weekly response into calendar events."""
     events = []
@@ -168,7 +169,7 @@ def parse_week(
             {
                 "start": start,
                 "end": end,
-                "summary": "School menu",
+                "summary": f"{school} menu",
                 "description": "\n".join(categories),
             }
         )
@@ -218,7 +219,7 @@ async def async_setup_entry(
                         )
                         continue
 
-                    events.extend(parse_week(payload, week_start, meal_time_id))
+                    events.extend(parse_week(payload, week_start, meal_time_id, school))
 
                 except Exception:
                     _LOGGER.exception(
