@@ -1,7 +1,7 @@
 {
   "domain": "pccsk12_school_menu",
   "name": "PCCSK12 School Menu",
-  "version": "0.1.14",
+  "version": "0.1.15",
   "documentation": "https://github.com/pailloM/pccsk12-school-menu",
   "requirements": [],
   "codeowners": ["@pailloM"],
