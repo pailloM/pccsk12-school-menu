@@ -7,5 +7,5 @@
   "iot_class": "cloud_polling",
   "issue_tracker": "https://github.com/pailloM/pccsk12-school-menu/issues",
   "requirements": [],
-  "version": "0.1.17"
+  "version": "0.2.0"
 }
