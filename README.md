@@ -43,7 +43,7 @@ Use this method if the repository is not yet in the Marketplace catalog.
 
 1. In Home Assistant, go to **Settings → Marketplace**.
 2. Select **Add from link**.
-3. Enter this repository’s GitHub address, or use the `owner/repository` format.
+3. Enter this repository’s GitHub address: `https://github.com/pailloM/pccsk12-school-menu`, or use the `owner/repository` format.
 4. Select **Add**, then open the repository in the Marketplace and select **Install**.
 5. Restart Home Assistant if prompted.
 6. Go to **Settings → Devices & services → Add integration**.
