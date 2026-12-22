@@ -2,6 +2,7 @@
   "domain": "pccsk12_school_menu",
   "name": "PCCSK12 School Menu",
   "codeowners": ["@pailloM"],
+  "categories": ["local_services"],
   "config_flow": true,
   "documentation": "https://github.com/pailloM/pccsk12-school-menu",
   "iot_class": "cloud_polling",
